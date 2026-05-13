@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoàng Văn Vinh | UI/UX Designer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">HVV</div>
+    <nav class="nav-links">
+      <a href="#showcase">Showcase</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">Dark</button>
+  </header>
+
+  <section class="showcase" id="showcase">
+    <div class="section-intro">
+      <p class="eyebrow">TOP DESIGN ALBUM</p>
+      <h2>Design stories that make recruiters pause.</h2>
+    </div>
+    <div class="showcase-gallery" id="showcaseGallery">
+      <article class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80" alt="Warm notebook interface" />
+        <div class="card-label">Bookmark Experience</div>
+      </article>
+      <article class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="3D interface concept" />
+        <div class="card-label">3D Mood Design</div>
+      </article>
+      <article class="showcase-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="Creative product interface" />
+        <div class="card-label">Creative UI Study</div>
+      </article>
+    </div>
+  </section>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="canvas-leaves" aria-hidden="true">
+        <span class="leaf leaf-1"></span>
+        <span class="leaf leaf-2"></span>
+        <span class="leaf leaf-3"></span>
+        <span class="leaf leaf-4"></span>
+        <span class="leaf leaf-5"></span>
+        <span class="leaf leaf-6"></span>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">UI/UX Designer Student</p>
+        <h1>Hoàng Văn <span class="hero-name">Vinh</span></h1>
+        <p class="hero-tagline">"Thiết kế trải nghiệm đơn giản, hiệu quả và có cảm xúc."</p>
+        <div class="hero-actions">
+          <a href="#projects" class="button primary">View Projects</a>
+          <a href="#contact" class="button secondary">Hire Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-head">
+        <p class="eyebrow">About Me</p>
+        <h2>Thiết kế cảm xúc với tư duy người dùng.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Là sinh viên trường GDU, hiện đang học ngành CNNT - Đồ Họa Kỹ Thuật Số. Tôi đang tập trung phát triển các dự án thiết kế UI/UX và xây dựng tư duy thiết kế lấy người dùng làm trung tâm.</p>
+          <p>Tôi tin rằng mỗi sản phẩm thiết kế cần thể hiện sự tinh tế, dễ dùng và giàu cảm xúc. Mục tiêu của tôi là tạo ra trải nghiệm không chỉ đẹp mà còn giúp người dùng cảm thấy tự tin và vui vẻ khi sử dụng.</p>
+        </div>
+        <div class="about-cards">
+          <div class="info-card">
+            <h3>Skills</h3>
+            <ul>
+              <li>Figma</li>
+              <li>Photoshop</li>
+              <li>Adobe Illustrator</li>
+              <li>UI Design</li>
+              <li>UX Thinking</li>
+              <li>Visual Design</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Nghe nhạc</li>
+              <li>Chơi game</li>
+              <li>Đi dạo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-head">
+        <p class="eyebrow">Projects</p>
+        <h2>Portfolio Highlight</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1518546305924-315b6ce8c9b8?auto=format&fit=crop&w=1000&q=80" alt="Bookmark design project" />
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Thiết kế Bookmark</span>
+            <h3>Bookmark Experience</h3>
+            <p>Thiết kế giao diện bookmark tinh gọn, tiện lợi, giúp người dùng lưu lại nội dung và quản lý thói quen đọc hiệu quả.</p>
+            <p class="project-role">Role: UI/UX Designer</p>
+            <button class="button tertiary open-modal" data-gallery="bookmark">Open Gallery</button>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="3D design concept" />
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Thiết kế mô hình 3D</span>
+            <h3>3D Interface Concept</h3>
+            <p>Mô hình thiết kế 3D giàu chiều sâu với tông màu ấm, tạo cảm giác cinematic và gợi mở trải nghiệm người dùng mới mẻ.</p>
+            <p class="project-role">Role: UI/UX Designer</p>
+            <button class="button tertiary open-modal" data-gallery="model3d">Open Gallery</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-head">
+        <p class="eyebrow">Skills & Experience</p>
+        <h2>Những năng lực tôi mang đến</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <h3>Figma</h3>
+          <div class="skill-bar"><span style="width: 92%"></span></div>
+        </div>
+        <div class="skill-card">
+          <h3>Photoshop</h3>
+          <div class="skill-bar"><span style="width: 88%"></span></div>
+        </div>
+        <div class="skill-card">
+          <h3>Adobe Illustrator</h3>
+          <div class="skill-bar"><span style="width: 84%"></span></div>
+        </div>
+        <div class="skill-card">
+          <h3>UI Design</h3>
+          <div class="skill-bar"><span style="width: 90%"></span></div>
+        </div>
+        <div class="skill-card">
+          <h3>UX Thinking</h3>
+          <div class="skill-bar"><span style="width: 86%"></span></div>
+        </div>
+        <div class="skill-card">
+          <h3>Visual Design</h3>
+          <div class="skill-bar"><span style="width: 89%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">Let’s create together</p>
+          <h2>Ready to bring your next product to life?</h2>
+          <p>Nếu bạn đang tìm kiếm một nhà thiết kế trẻ trung, sáng tạo và luôn tập trung vào trải nghiệm người dùng, hãy liên hệ ngay để cùng xây dựng giải pháp thiết kế hoàn hảo.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:hoangvanvinh8464@gmail.com" class="button primary">Email Me</a>
+          <a href="#" class="button secondary">Hire Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Hoàng Văn Vinh — UI/UX Designer Student</p>
+  </footer>
+
+  <div class="modal" id="galleryModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">×</button>
+      <h3 id="modalTitle">Project Gallery</h3>
+      <div class="modal-slide">
+        <button class="modal-nav prev" id="prevSlide" aria-label="Previous image">‹</button>
+        <img src="" alt="Project preview" id="modalImage" />
+        <button class="modal-nav next" id="nextSlide" aria-label="Next image">›</button>
+      </div>
+      <p class="modal-caption" id="modalCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
